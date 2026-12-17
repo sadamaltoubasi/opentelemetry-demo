@@ -11,6 +11,7 @@
 #     docker compose -f compose.yaml -f compose.full.yaml -f compose.observability.yaml up
 #   With extras (vendor customizations, additional components):
 #     docker compose -f compose.yaml [-f compose.full.yaml] -f compose.observability.yaml -f compose.extras.yaml up
+#
 
 x-default-logging: &logging
   driver: "json-file"
